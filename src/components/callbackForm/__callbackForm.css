@@ -1,0 +1,177 @@
+.callback-form {
+  margin: 5rem auto;
+}
+
+#success {
+  margin: 1rem auto;
+  padding: 1rem;
+  width: 100%;
+  max-width: 64rem;
+  text-align: center;
+  border: 1px solid var(--color__blue);
+  border-radius: 1.5rem;
+}
+
+.callback-form__container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 64rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.callback-form__container h3 {
+  padding: 0 0 1rem;
+  text-align: center;
+  font-size: 1.75rem;
+}
+
+.callback-form__container p {
+  margin: 0;
+  text-align: center;
+}
+
+.form {
+  margin-top: 2rem;
+  padding: 2rem 2.5rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background-color: #0a2e3c;
+  color: var(--color__white);
+  border: 0.1rem solid rgba(10, 46, 60, 0.95);
+  border-radius: 1rem;
+}
+
+.form__item {
+  display: flex;
+  flex-direction: column;
+}
+
+.form__item label {
+  padding-left: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.form__item input,
+.form__item textarea {
+  margin-top: 0.25rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  border: 0.1rem solid black;
+}
+
+.form__item label a {
+  color: var(--color__white);
+  transition: 0.24s all ease;
+  cursor: pointer;
+}
+
+.form__item label a:hover {
+  opacity: 0.8;
+}
+
+.form__item textarea {
+  height: 100%;
+  min-height: 10rem;
+}
+
+.form__submit-btn button {
+  padding: 1.2rem;
+  width: 100%;
+  border: none;
+  border-radius: 1.25rem;
+  background: var(--color__blue);
+  color: var(--color__white);
+  font-size: 1.35rem;
+  font-weight: 450;
+  transition: 0.24s all ease;
+  cursor: pointer;
+}
+
+.form__submit-btn button:hover {
+  opacity: .8;
+}
+
+/* ЧЕКБОКС */
+.checkbox__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.checkbox__trigger {
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 0.9375rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.25rem;
+  box-shadow: inset 0px 0px 0px 0.125rem var(--color__blue);
+  transition: all ease 0.24s;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.checkbox__label {
+  color: var(--color__white);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5rem;
+  flex: 1;
+  cursor: pointer;
+  transition: all ease 0.24s;
+}
+
+.checkbox__label a {
+  color: var(--color__white);
+  text-decoration: underline;
+  margin-left: 0.25rem;
+  cursor: pointer;
+}
+
+.checkbox__trigger:hover {
+  opacity: 0.64;
+}
+
+/* checked */
+.checkbox input:checked + .checkbox__inner > .checkbox__trigger {
+  background-color: var(--color__blue);
+  background-image: url('data:image/svg+xml,<svg width="16" height="13" viewBox="0 0 16 13" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14.0928 1.33335L5.42611 10L1.09277 5.66669" stroke="white" stroke-width="3"/></svg>');
+}
+
+.checkbox input:checked + .checkbox__inner > .checkbox__label {
+  font-weight: 500;
+}
+
+.checkbox input {
+  position: absolute;
+  opacity: 0;
+}
+
+/* универсальная ошибка */
+.form__item.is-error input,
+.form__item.is-error textarea {
+  border: 1px solid var(--color__error);
+}
+.error-text {
+  margin-top: 0.5rem;
+  padding-left: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--color__error);
+}
+
+.--checkbox.is-error .checkbox__trigger {
+  box-shadow: inset 0px 0px 0px 0.125rem var(--color__error)
+}
+
+
+/* media */
+@media screen and (max-width: 468px) {
+  .callback-form br {
+    display: none;
+  }
+}

@@ -1,0 +1,71 @@
+.flex {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	display: -webkit-flex;
+	justify-content: flex-start;
+	align-items: flex-start;
+	-ms-flex-direction: row;
+	flex-direction: row;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+	-webkit-box-orient: horizontal;
+	-webkit-box-direction: normal;
+	-webkit-box-align: start;
+	-ms-flex-align: start;
+	-webkit-box-pack: start;
+	-ms-flex-pack: start;
+}
+
+.--just-start {
+	justify-content: flex-start;
+	-webkit-box-pack: start;
+	-ms-flex-pack: start;
+}
+
+.--just-end {
+	justify-content: flex-end;
+	-webkit-box-pack: end;
+	-ms-flex-pack: end;
+}
+
+.--just-center {
+	justify-content: center;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
+}
+
+.--just-space {
+	justify-content: space-between;
+	-webkit-box-pack: justify;
+	-ms-flex-pack: justify;
+}
+
+.--align-stretch {
+	align-items: stretch;
+}
+
+.--align-start {
+	align-items: flex-start;
+	-webkit-box-align: start;
+	-ms-flex-align: start;
+}
+
+.--align-end {
+	align-items: flex-end;
+	-webkit-box-align: end;
+	-ms-flex-align: end;
+}
+
+.--align-center {
+	align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+}
+
+.--direction-column {
+	-ms-flex-direction: column;
+	flex-direction: column;
+	-webkit-box-orient: vertical;
+	-webkit-box-direction: normal;
+}

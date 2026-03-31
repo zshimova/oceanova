@@ -1,0 +1,73 @@
+.slider {
+	position: relative;
+}
+
+.slider .swiper-container {
+	overflow: hidden;
+	border: 1px solid red;
+	padding-bottom: 2rem;
+	margin-left: 1rem;
+	margin-right: 1rem;
+	position: relative;
+}
+
+.slider__item {
+	border: 1px dashed
+}
+
+.slider__btn.ui-button {
+	background-color: var(--color__fill-1);
+	border-radius: 50%;
+	width: 3em;
+	height: 3em;
+	padding: 0;
+	font-size: 1rem;
+}
+
+.slider__btn.ui-button .nuxt-icon {
+	font-size: 1rem;
+}
+
+.slider__btn.swiper-button-prev,
+.slider__btn.swiper-button-next {
+	top: calc(50% - 1.25em);
+}
+
+.slider__btn.swiper-button-prev {
+	left: -.625em
+}
+
+.slider__btn.swiper-button-next {
+	right: -.625em
+}
+
+.slider__btn.swiper-button-prev::after,
+.swiper-rtl .slider__btn.swiper-button-next::after,
+.slider__btn.swiper-button-next::after,
+.swiper-rtl .slider__btn.swiper-button-prev::after {
+	content: none;
+}
+
+.slider__btn.swiper-button-prev .nuxt-icon svg,
+.slider__btn.swiper-button-next .nuxt-icon svg {
+	width: 1em;
+	height: 1em;
+}
+
+.slider .swiper-pagination-bullet-active {
+	background-color: var(--color__fill-1);
+}
+
+@media screen and (max-width: 1680px) {
+	.slider__btn.swiper-button-prev,
+	.slider__btn.swiper-button-next {
+		top: calc(55% - 1.25em);
+	}
+}
+
+@media screen and (max-width: 1199px) {
+	.slider__btn.swiper-button-prev,
+	.slider__btn.swiper-button-next {
+		top: calc(58% - 1.25em);
+	}
+}

@@ -1,0 +1,68 @@
+.cookie {
+  position: fixed;
+  bottom: 1rem;
+  right: 0;
+  z-index: 1000;
+}
+.cookie__container {
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  background: var(--color__white);
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.cookie__container p {
+  font-size: 1.25rem;
+}
+.cookie-btns {
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.cookie-btns button {
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.187rem;
+  text-decoration: none;
+  border: none;
+  border-radius: 1.25rem;
+  background: var(--color__blue);
+  color: var(--color__white);
+  font-weight: 450;
+  transition: 0.24s all ease;
+}
+
+.cookie-btns button:hover {
+    background: #1E9BDB;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 990px) {
+  .cookie__container {
+    width: 100%;
+  }
+  .cookie-btns {
+    width: 100%;
+    display: grid;
+    gap: 0.5rem;
+  }
+}
+
+@media screen and (min-width: 991px) {
+  .cookie__container {
+    max-width: 60rem;
+  }
+  .cookie-btns {
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+  }
+  .cookie-btns button {
+    width: 100%;
+  }
+}

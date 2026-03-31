@@ -1,0 +1,46 @@
+.link {
+  text-decoration: none;
+  transition: all ease .24s;
+}
+
+.link:hover {
+  /* text-decoration: underline; */
+}
+
+.link:active {
+  opacity: 0.4;
+}
+
+.link.--color-1 {
+  color: var(--color__fill-1);
+}
+
+.link.--color-1:hover {
+  color: var(--color__fill-1-h);
+}
+
+.link.--color-dark {
+  color: var(--color__dark);
+}
+
+.link.--color-dark:hover {
+  color: var(--color__fill-1);
+}
+
+.link.--color-2 {
+  color: var(--color__fill-2);
+}
+
+.link.--color-2:hover {
+  color: var(--color__fill-1);
+}
+
+.link.--color-white {
+  color: var(--color__white);
+  opacity: .64;
+}
+
+.link.--color-white:hover {
+  color: var(--color__white);
+  opacity: 1;
+}

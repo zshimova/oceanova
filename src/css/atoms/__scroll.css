@@ -1,0 +1,30 @@
+.scroll {
+	-webkit-overflow-scrolling: touch;
+	scrollbar-gutter: stable;
+}
+
+.scroll::-webkit-scrollbar {
+    width: .375rem;
+	height: .375rem;
+}
+
+.scroll::-webkit-scrollbar-track {
+    background: rgba(62,62,65, .08);
+    border-radius: .5rem !important;
+}
+
+.scroll::-webkit-scrollbar-thumb {
+    background: var(--color__fill-1);
+    border-radius: .5rem;
+}
+
+.scroll::-webkit-scrollbar-thumb:hover {
+    background: var(--color__fill-1-h);
+}
+
+/* Стили только для Firefox */
+@-moz-document url-prefix() {
+	.scroll {
+		scrollbar-color: var(--color__fill-1) rgba(62,62,65, .08);
+	}
+}

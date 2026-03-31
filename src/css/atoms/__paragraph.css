@@ -1,0 +1,77 @@
+p {
+	margin: 1.5rem auto;
+}
+
+p b {
+	font-weight: 700;
+}
+
+.p.--xl,
+p.--xl {
+	font-size: 1.25rem;
+	line-height: 1.75rem;
+}
+
+.p.--l,
+p.--l {
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+}
+
+p,
+.--p {
+	font-size: 1.5rem;
+    line-height: 2rem;
+}
+
+p {
+	color: var(--color__dark);
+}
+
+.p.--m,
+p.--m {
+	font-size: 0.875rem;
+	line-height: 1.25rem;
+}
+
+p.--m {
+	color: var(--color__dark);
+}
+
+.p.--s,
+p.--s {
+	font-size: 0.75rem;
+	line-height: 1rem;
+}
+
+p.--s {
+	color: var(--color__dark);
+}
+
+.p.--xs,
+p.--xs {
+	font-size: 0.75rem;
+	line-height: 1rem;
+}
+
+p.--xs {
+	color: var(--color__dark);
+}
+
+
+@media screen and (max-width: 991px) {
+
+	.p.--xl,
+	p.--xl {
+		font-size: 1.25rem;
+		line-height: 1.75rem;
+	}
+}
+
+
+@media screen and  (min-width: 768px){
+	p {
+		font-size: 1.75rem;
+        line-height: 2.15rem;
+	}
+}

@@ -1,0 +1,86 @@
+.hero {
+	position: relative;
+	padding: 1rem 0 2rem;
+	background: rgba(10, 46, 60, 0.95) 0%;
+	color: var(--color__white);
+	overflow: hidden;
+}
+
+.hero .center-wrap {
+	z-index: 1;
+}
+
+.hero__title {
+	font-size: 2rem;
+}
+
+.hero__text {
+	color: var(--color__white);
+}
+
+.hero__text br {
+    display: none;
+}
+
+.hero__btns {
+    margin: 2rem 0 1rem;
+	display: grid;
+	gap: 1.25rem;
+}
+
+.hero__btn {
+	font-size: 1.45rem;
+	text-align: center;
+    padding: 1rem;
+	text-decoration: none;
+    border: none;
+    border-radius: 1.25rem;
+    background: var(--color__blue);
+    color: var(--color__white);
+    font-weight: 450;
+    transition: .24s all ease;
+}
+
+.hero__btn:hover {
+    background: #1E9BDB;
+    cursor: pointer;
+}
+
+.hero__blur {
+	position: absolute;
+	width: 20rem;
+	height: 19rem;
+	filter: blur(3rem);
+	opacity: 0.5;
+	background-image: linear-gradient(
+		to bottom right,
+		rgba(10, 46, 60, 0.95) 0%,
+		rgba(10, 46, 60, 0.85) 0%,
+		rgba(30, 155, 219, 0.6) 100%
+	);
+	right: 0px;
+	bottom: -9rem;
+	z-index: 0;
+}
+
+
+/* media */
+@media screen and (min-width: 480px) {
+	.hero__btn {
+        font-size: 1.187rem;
+	}
+}
+@media screen and (max-width: 767px) {
+	.hero__btns {
+		text-align: center;
+	}
+}
+@media screen and (min-width: 768px) {
+	.hero__text br {
+        display: block;
+    }
+    .hero__btns {
+        display: flex;
+        flex-wrap: wrap;
+    }
+}

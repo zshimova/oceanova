@@ -1,0 +1,72 @@
+.header {
+  background: rgba(10, 46, 60, 0.95) 0%;
+}
+
+.header .header__wrapper {
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header__logo-link {
+  width: fit-content;
+  display: flex;
+  gap: 0.25rem;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  color: var(--color__white);
+  transition: 0.24s all ease;
+}
+
+.header__logo-link:hover {
+  opacity: 0.8;
+}
+
+.header__logo {
+  width: 4.5rem;
+  height: auto;
+}
+
+.header__contacts {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.header__contacts svg {
+  padding: 0.5rem;
+  max-width: 3rem;
+  max-height: 3rem;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.51rem;
+  background: var(--color__blue);
+}
+
+.header__contacts svg path {
+  fill: var(--color__white);
+}
+
+.header__email {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: var(--color__white);
+  transition: 0.24s all ease;
+}
+
+.header__email:hover {
+  opacity: 0.8;
+}
+
+/* media */
+@media screen and (max-width: 767px) {
+  .header__contacts {
+    display: none;
+  }
+}
